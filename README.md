@@ -1,22 +1,41 @@
-<p align="center"><img src="images/mailbridge.png" width="94" alt="Mailbridge paper plane"></p>
+<p align="center"><img src="images/mailbridge.png" width="110" alt="Mailbridge logo"></p>
 <h1 align="center">Mailbridge</h1>
-<p align="center">Copy mail between IMAP accounts, back up folders to MBOX and restore an archive to a mailbox.</p>
-<p align="center"><strong>Windows x64 · 4.0.5 release candidate · Freeware</strong><br>Developed by <a href="https://github.com/AdiKhanOfficial">Adil Khan</a> · <a href="https://adikhanofficial.com">Website</a></p>
+<p align="center"><strong>Your mail. Your move.</strong></p>
+<p align="center">A desktop wizard for IMAP email migration, MBOX backup and mailbox restoration.</p>
+<p align="center">
+<a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/tag/v4.0.5"><img alt="Release" src="https://img.shields.io/badge/release-v4.0.5-2563eb?style=for-the-badge"></a>
+<img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4?style=for-the-badge">
+<img alt="Freeware" src="https://img.shields.io/badge/license-Freeware-16a34a?style=for-the-badge">
+</p>
+<p align="center"><a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/download/v4.0.5/Mailbridge-4.0.5-Setup-x64.exe"><strong>Download Installer</strong></a> · <a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/download/v4.0.5/Mailbridge-4.0.5-portable-x64.exe"><strong>Download Portable</strong></a> · <a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/tag/v4.0.5">Release notes</a></p>
+<p align="center">Developed by <a href="https://github.com/AdiKhanOfficial">Adil Khan</a> · <a href="https://adikhanofficial.com">Website</a> · Public release candidate</p>
 
-<p align="center"><a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/download/v4.0.5/Mailbridge-4.0.5-Setup-x64.exe"><b>Download installer</b></a> &nbsp; | &nbsp; <a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/download/v4.0.5/Mailbridge-4.0.5-portable-x64.exe">Portable edition</a> &nbsp; | &nbsp; <a href="https://github.com/AdiKhanOfficial/Mailbridge/releases/download/v4.0.5/SHA256SUMS.txt">SHA-256 checksums</a></p>
+---
 
 ![Mailbridge welcome screen in dark mode](images/dark.png)
 
-## Choose a Windows build
+## What you can do
+
+| IMAP migration | MBOX backup | Archive restoration |
+| :--- | :--- | :--- |
+| Copy selected folders between compatible email accounts. | Export mail to a local MBOX archive. | Import trusted MBOX archives into a destination mailbox. |
+
+- Guided source, destination and folder mapping workflow.
+- TLS connections with trusted server certificate validation.
+- Light and dark themes, transfer logs and background tray operation.
+
+## Download and get started
 
 | File | Best for |
 | --- | --- |
 | `Mailbridge-4.0.5-Setup-x64.exe` | Install Mailbridge and create shortcuts. |
 | `Mailbridge-4.0.5-portable-x64.exe` | Run without installing. Local app settings and transfer state may still be stored on the PC. |
 
-Both builds are unsigned. Compare your download with the matching entry in `SHA256SUMS.txt`. In PowerShell, run `Get-FileHash .\Mailbridge-4.0.5-Setup-x64.exe -Algorithm SHA256` or substitute the portable filename. Check the origin of the download before opening it.
+**Important:** Both builds are unsigned. Compare your download with the matching entry in `SHA256SUMS.txt`. In PowerShell, run `Get-FileHash .\Mailbridge-4.0.5-Setup-x64.exe -Algorithm SHA256` or substitute the portable filename. Check the origin of the download before opening it.
 
-## Migration examples
+<a id="migration-examples"></a>
+
+## Six practical migration use cases
 
 | From | To | When to use it |
 | --- | --- | --- |
