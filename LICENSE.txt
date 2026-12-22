@@ -1,0 +1,13 @@
+Mailbridge Freeware License (local release candidate)
+Copyright (c) 2026 Adil Khan. All rights reserved.
+
+You may install and use the official Mailbridge application free of charge for personal or business email migration on accounts you are authorized to manage. Keep an independent backup of your mail and verify each transfer before retiring a mailbox.
+
+This permission does not include redistribution, resale or modification of the Mailbridge application, except where applicable law or a separate license permits it. To share the app, link to its official release page.
+
+This license applies only to original Mailbridge material for which the developer holds the necessary rights. Third-party components remain under their respective licenses. This notice does not revoke rights already granted under earlier licenses.
+
+The software is provided as is, without warranty to the extent permitted by law.
+
+Developer: Adil Khan
+https://github.com/AdiKhanOfficial
